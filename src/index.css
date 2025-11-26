@@ -1,0 +1,17 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.652);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
